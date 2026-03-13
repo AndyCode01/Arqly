@@ -1,0 +1,20 @@
+{
+  "short_name": "Arqly",
+  "name": "Arqly - Scan to BIM Expert",
+  "icons": [
+    {
+      "src": "static/media/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "static/media/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#001440",
+  "background_color": "#ffffff"
+}

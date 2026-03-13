@@ -1,0 +1,116 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Configuración global de fuentes */
+@layer base {
+  body {
+    @apply font-sans;
+  }
+  
+  * {
+    @apply font-sans;
+  }
+}
+
+/* Ocultar scrollbar del carousel */
+.scrollbar-hide {
+  -ms-overflow-style: none;  /* Internet Explorer 10+ */
+  scrollbar-width: none;  /* Firefox */
+}
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;  /* Safari and Chrome */
+}
+
+/* Animación fade-in-up para el título del hero */
+@keyframes fade-in-up {
+  0% {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in-up {
+  opacity: 0;
+  animation: fade-in-up 1.5s ease-out 0.3s forwards;
+  animation-fill-mode: both;
+}
+
+/* Animación para el subtítulo */
+@keyframes fade-in-up-delay {
+  0% {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in-up-delay {
+  opacity: 0;
+  animation: fade-in-up-delay 1.5s ease-out 0.8s forwards;
+  animation-fill-mode: both;
+}
+
+/* Animación para el botón */
+@keyframes fade-in-up-button {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in-up-button {
+  opacity: 0;
+  animation: fade-in-up-button 1.5s ease-out 1.3s forwards;
+  animation-fill-mode: both;
+}
+
+/* Animación para el botón de WhatsApp */
+@keyframes pulse-whatsapp {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+}
+
+.whatsapp-pulse {
+  animation: pulse-whatsapp 2s infinite;
+}
+
+/* Efecto de onda para WhatsApp */
+@keyframes ripple {
+  0% {
+    transform: scale(0.8);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(2.4);
+    opacity: 0;
+  }
+}
+
+.whatsapp-ripple::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background-color: rgba(34, 197, 94, 0.4);
+  transform: translate(-50%, -50%) scale(0.8);
+  animation: ripple 2s infinite;
+}
