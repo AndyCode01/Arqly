@@ -83,6 +83,29 @@ const Portfolio = () => {
                 className="w-full h-96 object-cover rounded-lg shadow-2xl"
                 loading="lazy"
               />
+              
+              {/* Tarjeta de información del proyecto */}
+              <div className="absolute bottom-4 left-4 right-4 bg-white rounded-lg shadow-xl p-4 border-2 border-[#9EBF34]">
+                <ul className="space-y-1 text-sm">
+                  <li className="flex items-center text-gray-800">
+                    <span className="w-2 h-2 bg-[#001440] rounded-full mr-2"></span>
+                    <span className="font-semibold">{t.portfolio.projectInfo.type}</span>
+                  </li>
+                  <li className="flex items-center text-gray-800">
+                    <span className="w-2 h-2 bg-[#001440] rounded-full mr-2"></span>
+                    <span className="font-semibold">{t.portfolio.projectInfo.size}</span>
+                  </li>
+                  <li className="flex items-center text-gray-800">
+                    <span className="w-2 h-2 bg-[#001440] rounded-full mr-2"></span>
+                    <span className="font-semibold">{t.portfolio.projectInfo.lod}</span>
+                  </li>
+                  <li className="flex items-center text-gray-800">
+                    <span className="w-2 h-2 bg-[#001440] rounded-full mr-2"></span>
+                    <span className="font-semibold">{t.portfolio.projectInfo.country}</span>
+                  </li>
+                </ul>
+              </div>
+              
               <div className="absolute -bottom-4 -right-4 w-24 h-24 bg-[#9EBF34] bg-opacity-20 rounded-lg"></div>
               <div className="absolute -top-4 -left-4 w-16 h-16 bg-[#001440] rounded-lg"></div>
             </div>
@@ -270,12 +293,19 @@ const Portfolio = () => {
               
               {/* Columna izquierda - Lista de beneficios */}
               <div className="relative z-20 bg-white/80 rounded-3xl shadow-xl p-6 sm:p-8 border-2 border-[#e6f7c2] backdrop-blur-md order-2 md:order-1 scroll-animate" data-animation="slide-in-left-scroll">
-                <h4 className="text-xl sm:text-2xl md:text-3xl font-bold text-[#001440] mb-4 sm:mb-5 text-center md:text-left scroll-animate delay-100" data-animation="fade-in-scroll">{t.portfolio.whyWorkTitle} <span className="text-[#9EBF34]">{t.portfolio.whyWorkHighlight}</span></h4>
+                <h4 className="text-xl sm:text-2xl md:text-3xl font-bold text-[#001440] mb-3 sm:mb-4 text-center md:text-left scroll-animate delay-100" data-animation="fade-in-scroll">{t.portfolio.whyWorkTitle} <span className="text-[#9EBF34]">{t.portfolio.whyWorkHighlight}</span></h4>
+                
+                {t.portfolio.whyWorkDescription && (
+                  <p className="text-sm sm:text-base text-gray-700 leading-relaxed mb-5 sm:mb-6 font-sans">
+                    {t.portfolio.whyWorkDescription}
+                  </p>
+                )}
+                
                 <ul className="space-y-4 sm:space-y-5">
                   {t.portfolio.benefits.map((benefit, index) => (
                     <li key={index} className="flex items-start gap-3 sm:gap-4">
-                      <span className="inline-flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-gradient-to-tr from-[#9EBF34] to-[#001440] text-white text-2xl shadow-lg border-4 border-white flex-shrink-0">
-                        <svg className="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" /></svg>
+                      <span className="inline-flex items-center justify-center w-6 h-6 sm:w-7 sm:h-7 rounded-full bg-[#9EBF34] text-white flex-shrink-0 mt-0.5">
+                        <svg className="w-4 h-4 sm:w-5 sm:h-5" fill="none" stroke="currentColor" strokeWidth="2.5" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" /></svg>
                       </span>
                       <span className="text-sm sm:text-base md:text-lg font-medium text-[#001440] font-sans flex-1">{benefit}</span>
                     </li>
@@ -283,24 +313,77 @@ const Portfolio = () => {
                 </ul>
               </div>
 
-              {/* Columna derecha - Imagen circular */}
+              {/* Columna derecha - Imagen */}
               <div className="relative flex items-center justify-center order-1 md:order-2 scroll-animate" data-animation="slide-in-right-scroll">
-                <div className="absolute -top-10 -right-10 w-[300px] h-[300px] sm:w-[400px] sm:h-[400px] rounded-full bg-[#9EBF34] opacity-30 blur-2xl z-0"></div>
-                <div className="absolute top-6 right-6 w-16 h-16 sm:w-20 sm:h-20 rounded-full border-2 border-[#001440] bg-gradient-to-tr from-[#9EBF34] via-white to-[#e6f7c2] z-10 animate-pulse shadow-xl"></div>
-                <div className="absolute -bottom-6 left-0 w-20 h-20 sm:w-24 sm:h-24 bg-gradient-to-br from-[#001440] via-[#9EBF34] to-transparent opacity-20 rounded-full z-10 blur"></div>
-                <div className="absolute bottom-10 left-20 sm:left-24 w-8 h-8 sm:w-10 sm:h-10 bg-[#9EBF34] opacity-40 rounded-full z-10 blur-sm border border-white"></div>
-                <div className="w-full max-w-[20rem] sm:max-w-[24rem] md:max-w-[28rem] aspect-square rounded-full overflow-hidden shadow-2xl border-4 sm:border-[5px] border-[#9EBF34] flex items-center justify-center bg-gradient-to-br from-white via-[#f7ffe0] to-[#e6f7c2] relative z-20 transition-all duration-500">
+                <div className="w-full max-w-[20rem] sm:max-w-[24rem] md:max-w-[28rem] rounded-lg overflow-hidden hover:shadow-[0_15px_50px_rgba(158,191,52,0.4)] transition-shadow duration-300">
                   <img
-                    src="/images/oceanhouse.JPG"
-                    alt="Scan to BIM principal"
-                    className="w-full h-full object-cover object-center scale-110 drop-shadow-2xl"
+                    src="/images/revit.png"
+                    alt="Scan to BIM Revit Modeling"
+                    className="w-full h-full object-cover object-center"
                   />
                 </div>
-                {/* Elementos decorativos adicionales */}
-                <div className="absolute -top-4 left-1/2 w-10 h-10 sm:w-12 sm:h-12 bg-[#001440] opacity-10 rounded-full z-10 blur"></div>
-                <div className="absolute bottom-4 right-1/3 w-6 h-6 sm:w-8 sm:h-8 bg-[#9EBF34] opacity-50 rounded-full z-10 blur-sm border border-[#001440]"></div>
               </div>
 
+            </div>
+          </div>
+        </div>
+
+        {/* Simple and Clear Process Section */}
+        <div className="mt-16 sm:mt-20 scroll-animate" data-animation="fade-in-scroll">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div className="text-center mb-10 sm:mb-12">
+              <h3 className="text-2xl sm:text-3xl md:text-4xl font-bold text-[#001440] mb-3">
+                {t.portfolio.process.title} <span className="text-[#9EBF34]">{t.portfolio.process.titleHighlight}</span>
+              </h3>
+              <p className="text-sm sm:text-base text-gray-700 font-sans">
+                {t.portfolio.process.subtitle}
+              </p>
+            </div>
+
+            {/* Proceso en 3 pasos con banner */}
+            <div className="relative bg-gradient-to-br from-[#001440] to-[#003F7F] rounded-2xl shadow-2xl overflow-hidden">
+              {/* Elementos decorativos de fondo */}
+              <div className="absolute top-0 right-0 w-64 h-64 bg-[#9EBF34] opacity-5 rounded-full blur-3xl"></div>
+              <div className="absolute bottom-0 left-0 w-48 h-48 bg-[#9EBF34] opacity-5 rounded-full blur-2xl"></div>
+
+              {/* Banner Image */}
+              <div className="relative px-6 pt-6 sm:px-10 sm:pt-10">
+                <img 
+                  src="/images/banner.png" 
+                  alt="Scan to BIM Process" 
+                  className="w-full h-auto rounded-xl"
+                />
+              </div>
+
+              {/* Tarjetas */}
+              <div className="relative grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8 p-6 sm:p-10">
+                {t.portfolio.process.steps.map((step, index) => (
+                  <div key={index} className="relative">
+                    {/* Tarjeta del paso */}
+                    <div className="bg-white rounded-xl p-5 sm:p-6 h-full hover:shadow-xl transition-shadow duration-300 border-2 border-[#9EBF34]/20">
+                      {/* Número del paso */}
+                      <div className="flex items-center justify-center w-12 h-12 sm:w-14 sm:h-14 bg-gradient-to-br from-[#9EBF34] to-[#7a9f28] rounded-full text-white font-bold text-xl sm:text-2xl mb-4 mx-auto shadow-lg">
+                        {step.number}
+                      </div>
+                      
+                      {/* Título */}
+                      <h4 className="text-base sm:text-lg font-bold text-[#001440] mb-4 text-center uppercase tracking-wide">
+                        {step.title}
+                      </h4>
+                      
+                      {/* Lista de items */}
+                      <ul className="space-y-2">
+                        {step.items.map((item, itemIndex) => (
+                          <li key={itemIndex} className="flex items-start gap-2">
+                            <span className="inline-flex items-center justify-center w-1.5 h-1.5 bg-[#001440] rounded-full mt-2 flex-shrink-0"></span>
+                            <span className="text-xs sm:text-sm text-gray-700 font-medium">{item}</span>
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+                  </div>
+                ))}
+              </div>
             </div>
           </div>
         </div>

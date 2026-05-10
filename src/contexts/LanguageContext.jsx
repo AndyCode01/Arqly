@@ -20,16 +20,20 @@ export const LanguageProvider = ({ children }) => {
   
   // Detectar idioma inicial desde la URL o navegador
   const getInitialLanguage = () => {
-    const pathLanguage = window.location.pathname.split('/')[1];
+    // Usar location del hook para compatibilidad con SSR (no depende de window)
+    const pathLanguage = location.pathname.split('/')[1];
     if (pathLanguage === 'es' || pathLanguage === 'en') {
       return pathLanguage;
     }
-    // Detectar idioma del navegador como fallback
-    const browserLang = navigator.language || navigator.userLanguage;
-    return browserLang.startsWith('es') ? 'es' : 'en';
+    // Detectar idioma del navegador como fallback (solo en cliente)
+    if (typeof window !== 'undefined') {
+      const browserLang = navigator.language || navigator.userLanguage;
+      return browserLang.startsWith('es') ? 'es' : 'en';
+    }
+    return 'en'; // fallback SSR
   };
 
-  const [language, setLanguage] = useState(getInitialLanguage());
+  const [language, setLanguage] = useState(getInitialLanguage);
 
   // Sincronizar el idioma cuando cambia la URL
   useEffect(() => {

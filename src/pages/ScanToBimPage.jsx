@@ -190,77 +190,139 @@ const ScanToBimPage = () => {
         </div>
       </section>
 
-      {/* Proceso */}
-      <section className="py-20 bg-gray-50">
+      {/* SIMPLE AND CLEAR PROCESS */}
+      <section className="py-20 bg-white relative overflow-hidden">
         <div className="max-w-7xl mx-auto px-6 sm:px-6 lg:px-8">
-          <div className="text-center mb-16">
+          {/* Header */}
+          <div className="text-center mb-12">
             <h2 className="text-4xl sm:text-5xl font-bold text-[#001440] mb-4">
-              {language === 'en' ? 'Our ' : 'Nuestro '}
-              <span className="text-[#9EBF34]">{language === 'en' ? 'Process' : 'Proceso'}</span>
+              {language === 'en' ? 'Simple and Clear ' : 'Proceso Simple y Claro '}
+              <span className="text-[#9EBF34]">{language === 'en' ? 'Process' : ''}</span>
             </h2>
-            <div className="w-24 h-1 bg-[#9EBF34] mx-auto mb-6"></div>
-            <p className="text-xl text-gray-700 max-w-3xl mx-auto">
+            <p className="text-lg text-gray-700 max-w-3xl mx-auto">
               {language === 'en' 
-                ? 'Simple, transparent workflow from point cloud to Revit model'
-                : 'Flujo de trabajo simple y transparente desde nube de puntos hasta modelo Revit'}
+                ? 'We turn your scan data into a clean BIM model in Revit file.'
+                : 'Convertimos tus datos de escaneo en un modelo BIM limpio en archivo Revit.'}
             </p>
           </div>
 
-          <div className="grid md:grid-cols-4 gap-8">
-            <div className="text-center">
-              <div className="w-20 h-20 bg-[#001440] rounded-full flex items-center justify-center mx-auto mb-6 text-white text-2xl font-bold">
-                1
-              </div>
-              <h3 className="text-xl font-bold text-[#001440] mb-3">
-                {language === 'en' ? 'Share Point Cloud' : 'Comparte Nube de Puntos'}
-              </h3>
-              <p className="text-gray-700">
-                {language === 'en' 
-                  ? 'Send us your laser scan data via secure transfer'
-                  : 'Envíanos tus datos de escaneo láser por transferencia segura'}
-              </p>
-            </div>
+          {/* Process Banner Image */}
+          <div className="mb-12 max-w-6xl mx-auto">
+            <img 
+              src="/images/banner.png" 
+              alt={language === 'en' ? 'Scan to BIM Process' : 'Proceso Scan to BIM'} 
+              className="w-full h-auto rounded-xl shadow-2xl"
+            />
+          </div>
 
-            <div className="text-center">
-              <div className="w-20 h-20 bg-[#001440] rounded-full flex items-center justify-center mx-auto mb-6 text-white text-2xl font-bold">
-                2
+          {/* Process Cards Container */}
+          <div className="bg-[#00162E] rounded-3xl p-8 md:p-12 shadow-2xl max-w-6xl mx-auto">
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8 items-center">
+              
+              {/* Card 1: PLAN & SCAN */}
+              <div className="relative">
+                <div className="bg-white rounded-2xl p-8 shadow-lg">
+                  {/* Green Circle with Number */}
+                  <div className="flex justify-center mb-6">
+                    <div className="w-16 h-16 bg-[#9EBF34] rounded-full flex items-center justify-center">
+                      <span className="text-white text-2xl font-bold">1</span>
+                    </div>
+                  </div>
+                  
+                  {/* Title */}
+                  <h3 className="text-xl font-bold text-[#001440] mb-6 text-center">
+                    {language === 'en' ? 'PLAN & SCAN' : 'PLANIFICAR Y ESCANEAR'}
+                  </h3>
+                  
+                  {/* Bullet Points */}
+                  <ul className="space-y-3 text-gray-700 text-sm">
+                    <li className="flex items-start">
+                      <span className="text-[#001440] mr-2 font-bold">•</span>
+                      <span>{language === 'en' ? 'Defined scope' : 'Alcance definido'}</span>
+                    </li>
+                    <li className="flex items-start">
+                      <span className="text-[#001440] mr-2 font-bold">•</span>
+                      <span>{language === 'en' ? 'Check scope and LOD' : 'Verificar alcance y LOD'}</span>
+                    </li>
+                  </ul>
+                </div>
+                
+                {/* Arrow between cards - hidden on mobile */}
+                <div className="hidden md:block absolute -right-4 top-1/2 -translate-y-1/2 z-10">
+                  <svg className="w-8 h-8 text-[#9EBF34]" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M13.025 1l-2.847 2.828 6.176 6.176h-16.354v3.992h16.354l-6.176 6.176 2.847 2.828 10.975-11z"/>
+                  </svg>
+                </div>
               </div>
-              <h3 className="text-xl font-bold text-[#001440] mb-3">
-                {language === 'en' ? 'Technical Review' : 'Revisión Técnica'}
-              </h3>
-              <p className="text-gray-700">
-                {language === 'en' 
-                  ? 'We analyze requirements and provide timeline & quote'
-                  : 'Analizamos requerimientos y proporcionamos cronograma y cotización'}
-              </p>
-            </div>
 
-            <div className="text-center">
-              <div className="w-20 h-20 bg-[#001440] rounded-full flex items-center justify-center mx-auto mb-6 text-white text-2xl font-bold">
-                3
+              {/* Card 2: PROCESS & MODEL */}
+              <div className="relative">
+                <div className="bg-white rounded-2xl p-8 shadow-lg">
+                  {/* Green Circle with Number */}
+                  <div className="flex justify-center mb-6">
+                    <div className="w-16 h-16 bg-[#9EBF34] rounded-full flex items-center justify-center">
+                      <span className="text-white text-2xl font-bold">2</span>
+                    </div>
+                  </div>
+                  
+                  {/* Title */}
+                  <h3 className="text-xl font-bold text-[#001440] mb-6 text-center">
+                    {language === 'en' ? 'PROCESS & MODEL' : 'PROCESAR Y MODELAR'}
+                  </h3>
+                  
+                  {/* Bullet Points */}
+                  <ul className="space-y-3 text-gray-700 text-sm">
+                    <li className="flex items-start">
+                      <span className="text-[#001440] mr-2 font-bold">•</span>
+                      <span>{language === 'en' ? 'Organized model' : 'Modelo organizado'}</span>
+                    </li>
+                    <li className="flex items-start">
+                      <span className="text-[#001440] mr-2 font-bold">•</span>
+                      <span>{language === 'en' ? 'Modeling (Revit, Recap, Navisworks)' : 'Modelado (Revit, Recap, Navisworks)'}</span>
+                    </li>
+                    <li className="flex items-start">
+                      <span className="text-[#001440] mr-2 font-bold">•</span>
+                      <span>{language === 'en' ? 'Collaboration (Teams, Zoom)' : 'Colaboración (Teams, Zoom)'}</span>
+                    </li>
+                  </ul>
+                </div>
+                
+                {/* Arrow between cards - hidden on mobile */}
+                <div className="hidden md:block absolute -right-4 top-1/2 -translate-y-1/2 z-10">
+                  <svg className="w-8 h-8 text-[#9EBF34]" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M13.025 1l-2.847 2.828 6.176 6.176h-16.354v3.992h16.354l-6.176 6.176 2.847 2.828 10.975-11z"/>
+                  </svg>
+                </div>
               </div>
-              <h3 className="text-xl font-bold text-[#001440] mb-3">
-                {language === 'en' ? 'BIM Modeling' : 'Modelado BIM'}
-              </h3>
-              <p className="text-gray-700">
-                {language === 'en' 
-                  ? 'Expert team creates accurate Revit model'
-                  : 'Equipo experto crea modelo Revit preciso'}
-              </p>
-            </div>
 
-            <div className="text-center">
-              <div className="w-20 h-20 bg-[#001440] rounded-full flex items-center justify-center mx-auto mb-6 text-white text-2xl font-bold">
-                4
+              {/* Card 3: DELIVER & VERIFY */}
+              <div className="relative">
+                <div className="bg-white rounded-2xl p-8 shadow-lg">
+                  {/* Green Circle with Number */}
+                  <div className="flex justify-center mb-6">
+                    <div className="w-16 h-16 bg-[#9EBF34] rounded-full flex items-center justify-center">
+                      <span className="text-white text-2xl font-bold">3</span>
+                    </div>
+                  </div>
+                  
+                  {/* Title */}
+                  <h3 className="text-xl font-bold text-[#001440] mb-6 text-center">
+                    {language === 'en' ? 'DELIVER & VERIFY' : 'ENTREGAR Y VERIFICAR'}
+                  </h3>
+                  
+                  {/* Bullet Points */}
+                  <ul className="space-y-3 text-gray-700 text-sm">
+                    <li className="flex items-start">
+                      <span className="text-[#001440] mr-2 font-bold">•</span>
+                      <span>{language === 'en' ? 'Control quality' : 'Control de calidad'}</span>
+                    </li>
+                    <li className="flex items-start">
+                      <span className="text-[#001440] mr-2 font-bold">•</span>
+                      <span>{language === 'en' ? 'You receive clean model' : 'Recibes modelo limpio'}</span>
+                    </li>
+                  </ul>
+                </div>
               </div>
-              <h3 className="text-xl font-bold text-[#001440] mb-3">
-                {language === 'en' ? 'Quality Delivery' : 'Entrega de Calidad'}
-              </h3>
-              <p className="text-gray-700">
-                {language === 'en' 
-                  ? 'Receive coordinated model ready for your project'
-                  : 'Recibe modelo coordinado listo para tu proyecto'}
-              </p>
             </div>
           </div>
         </div>

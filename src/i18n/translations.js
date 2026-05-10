@@ -10,26 +10,23 @@ export const translations = {
     
     // Hero
     hero: {
-      title: "arqly",
-      subtitle: "Technical Revit Modeling Support",
-      description: "High-precision BIM modelers ready to integrate with your team and expand your production capacity"
+      title: "We turn point clouds into precise Revit models",
+      subtitle: "",
+      description: "Our expertise is in Scan to BIM modeling. Send us your cloud and receive a 3d model as soon as possible.",
+      cta: "Get a quote in 24h"
     },
     
     // Services
     services: {
-      title: "Cutting Edge",
-      titleHighlight: "Services",
-      description: "Cutting-edge technology and specialized experts for unique architectural projects.",
-      specialty: "Our Specialty",
-      scanTitle: "Specialists in",
-      scanTitleHighlight: "Scan to BIM",
-      scanDescription: "We turn real spaces into intelligent BIM models with precision and efficiency. Our Scan to BIM service helps you save time, reduce costs, and plan with confidence at every stage of your project.",
-      benefits: [
-        "Digitize spaces with millimetric accuracy.",
-        "Work with smart models that integrate architecture, structure, and MEP systems.",
-        "Avoid costly errors with reliable as-built documentation.",
-        "Accelerate design and renovation projects with data you can trust."
-      ]
+      title: "Revit -",
+      titleHighlight: "Scan to BIM",
+      titleEnd: "",
+      description: "",
+      specialty: "Our Expertise",
+      scanTitle: "Revit Modeling &",
+      scanTitleHighlight: "BIM Coordination",
+      scanDescription: "We are familiar with collaborative BIM workflows and project coordination environments. Our team works with professional software tools, including Autodesk Revit, Recap, and Navisworks, to ensure reliable and structured deliverables.",
+      benefits: []
     },
     
     // Portfolio
@@ -41,18 +38,55 @@ export const translations = {
       focusText: "At",
       focusHighlight: "Arqly",
       focusEnd: "we focus exclusively on Scan to BIM",
-      description1: "We are specialists in Scan to BIM services, dedicated to transforming spaces into precise and intelligent digital models. Unlike general firms, our expertise is fully concentrated on this field, which allows us to guarantee the highest quality, accuracy, and efficiency in every project.",
+      description1: "With proven experience in LOD standards, project structures and Scan to BIM workflows, we deliver the right level of quality each project demands.",
       description2: "Our commitment is to deliver first-class BIM models that become a reliable foundation for design, renovation, construction, and facility management. With Arqly, you can trust you are working with a team of true experts in Scan to BIM.",
-      whyWorkTitle: "Why Work",
-      whyWorkHighlight: "With Us",
+      whyWorkTitle: "Our",
+      whyWorkHighlight: "Specialty",
+      whyWorkDescription: "We turn real spaces into intelligent BIM models with precision and efficiency. Our Scan to BIM service helps you save time, reduce costs, and plan with confidence at every stage of your project.",
       benefits: [
-        "Improve project margins",
-        "Scale without hiring",
-        "Deliver faster",
-        "Reduce production pressure",
-        "Maintain technical accuracy",
-        "Operate securely and confidentially"
-      ]
+        "Digitize spaces with millimetric accuracy.",
+        "Work with smart models that integrate architecture, structure, and MEP systems.",
+        "Avoid costly errors with reliable as-built documentation.",
+        "Accelerate design and renovation projects with data you can trust."
+      ],
+      process: {
+        title: "Simple and Clear",
+        titleHighlight: "Process",
+        subtitle: "We turn your scan data into a clean BIM model in Revit file.",
+        steps: [
+          {
+            number: "1",
+            title: "Plan & Scan",
+            items: [
+              "Defined scope",
+              "Check scope and LOD"
+            ]
+          },
+          {
+            number: "2",
+            title: "Process & Model",
+            items: [
+              "Organized model",
+              "Modeling (Revit, Recap, Navisworks)",
+              "Collaboration (Teams, Zoom)"
+            ]
+          },
+          {
+            number: "3",
+            title: "Deliver & Verify",
+            items: [
+              "Control quality",
+              "You receive clean model"
+            ]
+          }
+        ]
+      },
+      projectInfo: {
+        type: "Type (hospital)",
+        size: "22 square feets",
+        lod: "LOD 350",
+        country: "Country: United states"
+      }
     },
     
     // Case Study
@@ -153,26 +187,23 @@ export const translations = {
     
     // Hero
     hero: {
-      title: "arqly",
-      subtitle: "Soporte Técnico en Modelado Revit",
-      description: "Modeladores BIM de alta precisión listos para integrarse con tu equipo y expandir tu capacidad de producción"
+      title: "Convertimos nubes de puntos en modelos Revit precisos",
+      subtitle: "",
+      description: "Nuestra experiencia está en el modelado Scan to BIM. Envíanos tu nube y recibe un modelo 3d lo antes posible.",
+      cta: "Obtén una cotización en 24h"
     },
     
     // Services
     services: {
-      title: "Servicios de",
-      titleHighlight: "Vanguardia",
-      description: "Tecnología de punta y expertos especializados para proyectos arquitectónicos únicos.",
-      specialty: "Nuestra Especialidad",
-      scanTitle: "Especialistas en",
-      scanTitleHighlight: "Scan to BIM",
-      scanDescription: "Convertimos espacios reales en modelos BIM inteligentes con precisión y eficiencia. Nuestro servicio de Scan to BIM te ayuda a ahorrar tiempo, reducir costos y planificar con confianza en cada etapa de tu proyecto.",
-      benefits: [
-        "Digitaliza espacios con precisión milimétrica.",
-        "Trabaja con modelos inteligentes que integran arquitectura, estructura y sistemas MEP.",
-        "Evita errores costosos con documentación confiable del estado actual.",
-        "Acelera proyectos de diseño y renovación con datos en los que puedes confiar."
-      ]
+      title: "Revit -",
+      titleHighlight: "Scan to BIM",
+      titleEnd: "",
+      description: "",
+      specialty: "Nuestra Experiencia",
+      scanTitle: "Modelado Revit &",
+      scanTitleHighlight: "Coordinación BIM",
+      scanDescription: "Estamos familiarizados con flujos de trabajo colaborativos BIM y entornos de coordinación de proyectos. Nuestro equipo trabaja con herramientas de software profesional, incluyendo Autodesk Revit, Recap y Navisworks, para asegurar entregables confiables y estructurados.",
+      benefits: []
     },
     
     // Portfolio
@@ -184,18 +215,55 @@ export const translations = {
       focusText: "En",
       focusHighlight: "Arqly",
       focusEnd: "nos enfocamos exclusivamente en Scan to BIM",
-      description1: "Somos especialistas en servicios de Scan to BIM, dedicados a transformar espacios en modelos digitales precisos e inteligentes. A diferencia de empresas generales, nuestra experiencia está completamente concentrada en este campo, lo que nos permite garantizar la más alta calidad, precisión y eficiencia en cada proyecto.",
+      description1: "Con experiencia comprobada en estándares LOD, estructuras de proyectos y flujos de trabajo Scan to BIM, entregamos el nivel de calidad adecuado que cada proyecto demanda.",
       description2: "Nuestro compromiso es entregar modelos BIM de primera clase que se conviertan en una base confiable para diseño, renovación, construcción y gestión de instalaciones. Con Arqly, puedes confiar en que trabajas con un equipo de verdaderos expertos en Scan to BIM.",
-      whyWorkTitle: "Por qué Trabajar",
-      whyWorkHighlight: "Con Nosotros",
+      whyWorkTitle: "Nuestra",
+      whyWorkHighlight: "Especialidad",
+      whyWorkDescription: "Convertimos espacios reales en modelos BIM inteligentes con precisión y eficiencia. Nuestro servicio de Scan to BIM te ayuda a ahorrar tiempo, reducir costos y planificar con confianza en cada etapa de tu proyecto.",
       benefits: [
-        "Mejora los márgenes de proyecto",
-        "Escala sin contratar",
-        "Entrega más rápido",
-        "Reduce la presión de producción",
-        "Mantén la precisión técnica",
-        "Opera de forma segura y confidencial"
-      ]
+        "Digitaliza espacios con precisión milimétrica.",
+        "Trabaja con modelos inteligentes que integran arquitectura, estructura y sistemas MEP.",
+        "Evita errores costosos con documentación confiable del estado actual.",
+        "Acelera proyectos de diseño y renovación con datos en los que puedes confiar."
+      ],
+      process: {
+        title: "Proceso Simple",
+        titleHighlight: "y Claro",
+        subtitle: "Convertimos tus datos de escaneo en un modelo BIM limpio en archivo Revit.",
+        steps: [
+          {
+            number: "1",
+            title: "Planificar & Escanear",
+            items: [
+              "Alcance definido",
+              "Verificar alcance y LOD"
+            ]
+          },
+          {
+            number: "2",
+            title: "Procesar & Modelar",
+            items: [
+              "Modelo organizado",
+              "Modelado (Revit, Recap, Navisworks)",
+              "Colaboración (Teams, Zoom)"
+            ]
+          },
+          {
+            number: "3",
+            title: "Entregar & Verificar",
+            items: [
+              "Control de calidad",
+              "Recibes modelo limpio"
+            ]
+          }
+        ]
+      },
+      projectInfo: {
+        type: "Tipo (hospital)",
+        size: "22 pies cuadrados",
+        lod: "LOD 350",
+        country: "País: Estados Unidos"
+      }
     },
     
     // Case Study

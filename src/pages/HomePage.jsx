@@ -52,10 +52,9 @@ const HomePage = () => {
         if (entry.isIntersecting) {
           const animationType = entry.target.getAttribute('data-animation');
           if (animationType) {
-            // console.log('✨ Activating animation:', animationType, 'on', entry.target.tagName);
-            // Add the animation class directly - CSS will handle the animation
+            
             entry.target.classList.add(animationType);
-            // Don't unobserve so it can re-animate on language change
+            
           }
         }
       });
@@ -63,15 +62,15 @@ const HomePage = () => {
 
     const observer = new IntersectionObserver(observerCallback, observerOptions);
     
-    // Wait a bit for components to render before observing
+    
     const setupObserverTimer = setTimeout(() => {
       const elementsToAnimate = document.querySelectorAll('.scroll-animate');
-      // console.log('🎬 Observing', elementsToAnimate.length, 'elements for scroll animations');
+      
       elementsToAnimate.forEach(element => {
-        // console.log('Element:', element.tagName, 'Animation:', element.getAttribute('data-animation'));
+        
         observer.observe(element);
       });
-    }, 500); // Increased delay to ensure components are fully rendered
+    }, 500); 
 
     return () => {
       clearTimeout(heroTimer);

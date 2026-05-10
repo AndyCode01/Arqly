@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
+    "build:prerender": "vite build && vite build --ssr src/entry-server.jsx && node prerender.mjs",
     "lint": "eslint .",
     "preview": "vite preview"
   },

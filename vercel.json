@@ -1,4 +1,14 @@
 {
+  "outputDirectory": "dist/client",
+  "buildCommand": "npm run build:prerender",
+  "redirects": [
+    { "source": "/architectural-drafting-service-bim",   "destination": "/en/scan-to-bim", "permanent": true },
+    { "source": "/architectural-drafting-service-bim/",  "destination": "/en/scan-to-bim", "permanent": true },
+    { "source": "/es/architectural-drafting-service-bim",  "destination": "/es/scan-to-bim", "permanent": true },
+    { "source": "/es/architectural-drafting-service-bim/", "destination": "/es/scan-to-bim", "permanent": true },
+    { "source": "/revit-drafting-services",  "destination": "/en/scan-to-bim", "permanent": true },
+    { "source": "/revit-drafting-services/", "destination": "/en/scan-to-bim", "permanent": true }
+  ],
   "rewrites": [
     { "source": "/(.*)", "destination": "/index.html" }
   ],
